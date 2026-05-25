@@ -1,0 +1,11 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# Keep screenshot folder structure, but avoid accidentally committing large exports.
+screenshots/*.bmp
+screenshots/*.tiff
+exports/
+
